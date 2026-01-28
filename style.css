@@ -1,0 +1,458 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style-type: none;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background-color: rgb(223, 220, 220);
+    z-index: 1;
+
+}
+
+.nav__wrapper {
+    padding-left: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__ul {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-left: 210px;
+}
+
+.lists {
+    color: #FE753F;
+}
+
+.list:hover {
+    color: #d1ba44;
+    transition: all 0.3s ease-in;
+}
+
+.header__btn {
+    margin-right: 207px;
+    color: white;
+    padding: 15px 30px;
+    background-color: #2E6EFF;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease-in;
+}
+
+.header__btn:hover {
+    background-color: #163174;
+}
+
+.hero__wrapper {
+    display: flex;
+    gap: 200px;
+    position: relative;
+}
+
+.info {
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.hero__title {
+    font-size: 61px;
+}
+
+.text {
+    color: #030A1B;
+    margin-top: 23px;
+}
+
+.shopping {
+    position: absolute;
+    top: 490px;
+    right: 690px;
+    height: 70px;
+    display: flex;
+    gap: 30px;
+    box-shadow: 20px 20px 20px 20px rgb(243, 242, 242);
+    align-items: center;
+}
+
+.locations {
+    font-size: 16px;
+    color: #030A1B;
+}
+
+.loc {
+    display: flex;
+}
+
+.vector {
+    width: 10px;
+    margin-top: 7px;
+    margin-left: 5px;
+}
+
+.search__btn {
+    background-color: #2E6EFF;
+    color: white;
+    margin-top: 31px;
+    margin-bottom: 30px;
+    padding: 10px 20px 10px 40px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.line {
+    padding-top: 15px;
+}
+
+.partners {
+    padding-top: 150px;
+}
+
+.img {
+    width: 484px;
+    margin-top: 20px;
+}
+
+.partners__svg {
+    position: relative;
+    bottom: 60px;
+    right: 87px;
+}
+
+.image {
+    margin-left: 85px;
+    margin-top: 30px;
+}
+
+.cards__wrapper {
+    padding-left: 120px;
+}
+
+.box {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.cards__title {
+    margin-bottom: 70px;
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.cards__svg {
+    position: relative;
+    right: 280px;
+    bottom: 15px;
+}
+
+.paragraph {
+    color: #FE753F;
+    margin-left: 810px;
+}
+
+.card {
+    background-color: rgb(248, 243, 243);
+    width: 363px;
+    border-radius: 10px;
+    box-shadow: 5px 7px 5px 5px rgb(241, 240, 240);
+}
+
+.title {
+    margin-left: 10px;
+    margin-top: 15px;
+    display: flex;
+    gap: 100px;
+}
+
+.location {
+    margin-left: 10px;
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.east {
+    color: #030A1B;
+}
+
+.icons {
+    margin-left: 10px;
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.price {
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-top: 15px;
+    align-items: center;
+    display: flex;
+    gap: 120px;
+}
+
+.cost {
+    color: #FE753F;
+}
+
+.cards__btn {
+    color: white;
+    background-color: #2E6EFF;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.cards__btn:hover {
+    background-color: #163174;
+    transition: all 0.5s ease-in;
+}
+
+.property {
+    padding-top: 100px;
+}
+
+.property__wrapper {
+    position: relative;
+}
+
+.property__svg {
+    position: absolute;
+    left: 571px;
+    bottom: 680px;
+}
+
+.property__text {
+    margin-top: 10px;
+    color: #030A1B;
+    margin-bottom: 70px;
+}
+
+.bigbox {
+    justify-content: center;
+    display: flex;
+    gap: 400px;
+}
+
+.features {
+    background-color: rgb(245, 242, 242);
+    width: 302px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.features:hover {
+    transform: scale(1.2);
+    transition: all 0.5s ease-in;
+}
+
+.security {
+    width: 46px;
+    height: 46px;
+    padding: 13px;
+    background-color: rgb(251, 206, 213);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 11px;
+}
+
+.property__p {
+    margin-top: 10px;
+    color: #030A1B;
+}
+
+.property__img {
+    position: absolute;
+    left: 570px;
+    bottom: 30px;
+    width: 300px;
+}
+
+.customer__wrapper {
+    position: relative;
+}
+
+.customer__title {
+    color: #FE753F;
+    margin-bottom: 20px;
+    margin-top: 150px;
+}
+
+.customer__icon {
+    position: absolute;
+    left: 555px;
+    bottom: 321px;
+}
+
+.customer__text {
+    margin-top: 70px;
+}
+
+.justinlee {
+    border: 2px solid #FE753F1A;
+    border-radius: 10px;
+    width: 430px;
+    padding: 10px;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.customer__info {
+    color: #030A1B;
+}
+
+.customer__svg {
+    margin-left: 50px;
+}
+
+.customer__p {
+    color: #030A1B;
+    margin-top: 20px;
+}
+
+.customers {
+    margin-top: 55px;
+    margin-bottom: 45px;
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+.dots {
+    width: 65px;
+}
+
+.cube {
+    padding-top: 70px;
+    padding-bottom: 50px;
+    background-color: #433E89;
+    margin-top: 150px;
+    width: 1100px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.inp {
+    padding: 15px 400px 15px 25px;
+    border-radius: 10px;
+    margin-left: 150px;
+    border: none;
+}
+
+.owner__title {
+    color: white;
+    margin-bottom: 30px;
+}
+
+.owner__text {
+    color: white;
+    margin-bottom: 70px;
+}
+
+.halfcircle {
+    position: absolute;
+    right: 1050px;
+    bottom: 120px;
+}
+
+.btn {
+    padding: 13px 18px 13px 18px;
+    color: white;
+    background-color: #2E6EFF;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    right: 101px;
+}
+.btn:hover {
+    background-color: #3adb2b;
+    transition: all 0.5s ease-in;
+}
+
+.fullcircle {
+    position: absolute;
+    left: 890px;
+}
+
+.footer {
+    margin-bottom: 50px;
+}
+
+.footer__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.start {
+    margin-left: 50px;
+    margin-top: 150px;
+}
+
+.facebook {
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+    background-color: #FE753F;
+    border-radius: 17px;
+}
+
+.svgs {
+    display: flex;
+    gap: 10px;
+
+}
+
+.logo {
+    margin-bottom: 20px;
+}
+
+.footer__text {
+    color: #030A1B;
+    margin-bottom: 20px;
+}
+
+.footer__info {
+    margin-top: 160px;
+}
+
+.footer__title {
+    margin-bottom: 10px;
+}
+
+.company {
+    color: #030A1B;
+    margin-bottom: 10px;
+}
